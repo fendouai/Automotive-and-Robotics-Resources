@@ -39,3 +39,5 @@ A learn-by-doing course. Every module has: **concepts → hands-on steps → exe
 - Beginner path: Modules 01–05 (≈ 1 weekend)
 - Intermediate: 06–09 (≈ 1 weekend)
 - Advanced: 10–12 (≈ 1 weekend)
+
+For a follow-up capstone, [BotsTest](https://botstest.com/) has a [ROS 2 application roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) for packaging cooperating nodes, checking launch configuration, and documenting a reproducible handover.
